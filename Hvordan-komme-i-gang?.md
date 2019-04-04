@@ -33,15 +33,14 @@ Hvis du skal gjøre dette i andre prosjekter, kan du finne denne lenken du ønsk
 - vi vil aldri at dere skal putte noe direkte inn i den greina som heter master. Vi har som regel en oppdatert gren som ikke er master-greina, og det kan være lurt å ta en rask titt på "insights" tabben under fanen "network" for å se hvor vi for tiden jobber. Naviger til den siste stabile varianten (navn kan variere, her kommer vi til å endre litt policy etterhvert), og pass på at denne er din aktive branch før du lager dine egne ting.
 
 ## Git commandoer du kan ha bruk for:
-
-git fetch 
-git checkout _branchnavn_
-git pull origin _branchnavn_
-git add _filnavn_
-git add .
-git commit -m "forklaring"
-git pull origin _branchnavn_     _Ja, jeg repeterer fordi alltid pull før push_
-git push origin _branchnavn_
+* git fetch 
+* git checkout _branchnavn_
+* git pull origin _branchnavn_
+* git add _filnavn_
+* git add .
+* git commit -m "forklaring"
+* git pull origin _branchnavn_     _Ja, jeg repeterer fordi alltid pull før push_
+* git push origin _branchnavn_
 
 Hvis du får en konflikt og du ikke vet hvordan å fikse det, hent en av oss :)
 
