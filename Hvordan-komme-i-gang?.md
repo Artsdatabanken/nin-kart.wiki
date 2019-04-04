@@ -1,4 +1,4 @@
-## En opstarts-guide for deg som er helt ny på bruk av Git 
+## En oppstarts-guide for deg som er helt ny på bruk av Git 
 
 **I denne guiden tar jeg utgangspunkt i at du sitter på Windows, men ting er som regel ganske likt på andre systemer også, det viktigste er at du får tak i omtrentlig noe riktig.**
 
@@ -29,9 +29,21 @@ Aller først må du finne ut hvor du ønsker å plassere ting. For å kjøre pro
 - se på magien av at github plasserer prosjektet for deg.
 Hvis du skal gjøre dette i andre prosjekter, kan du finne denne lenken du ønsker å kopiere på prosjektets fremside, hvor det er en stor og fin og grønn knapp som det står "Clone or download" på. Det er denne du skal kopiere og skrive etter git clone.
 
+## Sett bruker
+Den første gangen du lager en commit kan det være github ber deg om å konfigurere deg opp mot riktig github bruker, da gjør du som den forteller deg. 
+- skriv første kommando som powershell har listet opp
+- rediger i editoren og lagre
+- skriv neste kommando
+- neste gang du nå pusher, vil den be deg logge deg på.
+Editoren som automatisk dukker opp da heter vim. Når du har redigert det den ber om, kan du lagre eller forlate. 
+  - fjerne hash-tegnet på to linjer med navn og mail
+  - skrive inn ditt github-brukernavn og din github-email, 
+  - trykke ctrl-c for å aktivere exit-kommandoene. 
+  - her kan du velge å lagre eller forkaste med å skrive ":wq" for å lagre eller ":qa!" for å forkaste.  
+
 ## Litt viktig:
 - vi vil aldri at dere skal putte noe direkte inn i den greina som heter master. Vi har som regel en oppdatert gren som ikke er master-greina, og det kan være lurt å ta en rask titt på "insights" tabben under fanen "network" for å se hvor vi for tiden jobber. Naviger til den siste stabile varianten (navn kan variere, her kommer vi til å endre litt policy etterhvert), og pass på at denne er din aktive branch før du lager dine egne ting.
-- Den første gangen du lager en commit kan det være github ber deg om å konfigurere deg opp mot riktig github bruker, da gjør du som den forteller deg. Editoren som automatisk dukker opp da heter vim, og kan være noe vanskelig å komme seg ut av om man er litt ny. Når du har redigert det den ber om (fjernet stjernetegn på to linjer og skrevet inn ditt github-brukernavn og din github-email, kan du trykke ctr-c for å aktivere exit-kommandoene. her kan du velge å lagre eller forkaste med å skrive ":wq" for å lagre eller ":qa!" for å forkaste.  
+
 
 ## Git commandoer du kan ha bruk for:
 * git fetch 
