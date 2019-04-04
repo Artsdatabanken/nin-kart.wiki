@@ -1,4 +1,4 @@
-# En nybegynner guide for å starte med GitHub og dette prosjektet for første gang.
+## En opstarts-guide for deg som er helt ny på bruk av Git 
 
 **I denne guiden tar jeg utgangspunkt i at du sitter på Windows, men ting er som regel ganske likt på andre systemer også, det viktigste er at du får tak i omtrentlig noe riktig.**
 
@@ -22,6 +22,28 @@ Aller først må du finne ut hvor du ønsker å plassere ting. For å kjøre pro
   - Du kan gå oppover i filsystemet igjen ved å skrive cd ..
 - Nå er du klar for å la prosjektet flytte inn!
 
+## Hent ned prosjektet
+- Naviger deg frem til riktig plass i powershell
+- skriv kommandoen "git clone https://github.com/Artsdatabanken/nin-kart-frontend.git" 
+- trykk enter
+- se på magien av at github plasserer prosjektet for deg.
+Hvis du skal gjøre dette i andre prosjekter, kan du finne denne lenken du ønsker å kopiere på prosjektets fremside, hvor det er en stor og fin og grønn knapp som det står "Clone or download" på. Det er denne du skal kopiere og skrive etter git clone.
+
+## Litt viktig:
+- vi vil aldri at dere skal putte noe direkte inn i den greina som heter master. Vi har som regel en oppdatert gren som ikke er master-greina, og det kan være lurt å ta en rask titt på "insights" tabben under fanen "network" for å se hvor vi for tiden jobber. Naviger til den siste stabile varianten (navn kan variere, her kommer vi til å endre litt policy etterhvert), og pass på at denne er din aktive branch før du lager dine egne ting.
+
+## Git commandoer du kan ha bruk for:
+
+git fetch 
+git checkout _branchnavn_
+git pull origin _branchnavn_
+git add _filnavn_
+git add .
+git commit -m "forklaring"
+git pull origin _branchnavn_     _Ja, jeg repeterer fordi alltid pull før push_
+git push origin _branchnavn_
+
+Hvis du får en konflikt og du ikke vet hvordan å fikse det, hent en av oss :)
 
 
 
