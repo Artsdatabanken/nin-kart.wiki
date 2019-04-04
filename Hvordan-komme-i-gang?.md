@@ -1,3 +1,5 @@
+# En nybegynner guide for å starte med GitHub og dette prosjektet for første gang.
+
 **I denne guiden tar jeg utgangspunkt i at du sitter på Windows, men ting er som regel ganske likt på andre systemer også, det viktigste er at du får tak i omtrentlig noe riktig.**
 
 ## Ting du må installere
