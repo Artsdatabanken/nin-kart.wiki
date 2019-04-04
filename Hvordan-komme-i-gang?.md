@@ -8,7 +8,7 @@
 
 ## Ting du mest sannsynlig allerede har
 - En eller annen form for powershell søk etter powershell så bør noen alternativer dukke opp
-- En eller annen tekstredigerer som notepad eller lignende. Skal du programmere mye eller gjøre store endringer anbefaler jeg å skaffe noe litt mer fancy som gir deg fine farger på koden som gjør den lettere å lese, samt filhierarki i programmet. Vi bruker Visual Studio Code, men en mer nybegynnervariant er kanskje notepad++ eller atom. 
+- En eller annen tekstredigerer som notepad eller lignende. Skal du programmere mye eller gjøre store endringer anbefaler jeg å skaffe noe litt mer fancy som gir deg fine farger på koden som gjør den lettere å lese, samt filhierarki i programmet. Vi bruker [Visual Studio Code](https://code.visualstudio.com/), men en mer nybegynnervariant er kanskje [Notepad++](https://notepad-plus-plus.org/download/) eller [Atom](https://atom.io/). 
 
 ## Bestem hvor prosjektet skal bo, og naviger deg frem
 Aller først må du finne ut hvor du ønsker å plassere ting. For å kjøre prosjektet lokalt må du ha prosjektet liggende en plass lokalt. Det er egentlig ganske enkelt å sette opp.
