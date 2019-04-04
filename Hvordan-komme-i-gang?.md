@@ -31,6 +31,7 @@ Hvis du skal gjøre dette i andre prosjekter, kan du finne denne lenken du ønsk
 
 ## Litt viktig:
 - vi vil aldri at dere skal putte noe direkte inn i den greina som heter master. Vi har som regel en oppdatert gren som ikke er master-greina, og det kan være lurt å ta en rask titt på "insights" tabben under fanen "network" for å se hvor vi for tiden jobber. Naviger til den siste stabile varianten (navn kan variere, her kommer vi til å endre litt policy etterhvert), og pass på at denne er din aktive branch før du lager dine egne ting.
+- Den første gangen du lager en commit kan det være github ber deg om å konfigurere deg opp mot riktig github bruker, da gjør du som den forteller deg. Editoren som automatisk dukker opp da heter vim, og kan være noe vanskelig å komme seg ut av om man er litt ny. Når du har redigert det den ber om (fjernet stjernetegn på to linjer og skrevet inn ditt github-brukernavn og din github-email, kan du trykke ctr-c for å aktivere exit-kommandoene. her kan du velge å lagre eller forkaste med å skrive ":wq" for å lagre eller ":qa!" for å forkaste.  
 
 ## Git commandoer du kan ha bruk for:
 * git fetch 
