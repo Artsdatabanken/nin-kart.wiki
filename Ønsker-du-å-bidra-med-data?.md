@@ -1,0 +1,3 @@
+Hvis du ønsker å bidra med data til kartet tar vi gledelig imot pull requests. Hvis du ønsker å prate med en av oss først, oppfordrer vi deg til å legge inn en issue, så tar de av oss med mulighet til det kontakt med deg så fort vi kan. 
+
+Hvis du heller ønsker å sende en mail, kan du kontakte oss på postmottak@artsdatabanken.no. Det er topp om du nevner det er relatert til NIN-kart data i tittelfeltet. 
