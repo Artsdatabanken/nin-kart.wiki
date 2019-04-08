@@ -48,7 +48,7 @@ Editoren som automatisk dukker opp da heter vim. Når du har redigert det den be
 ## Git commandoer du kan ha bruk for:
 * git fetch 
 * git checkout _branchnavn_
-* git stash brukes som kommando om det markeres en "M" først i linja, og du ikke vil endre noe (base se) 
+* git stash brukes som kommando om det markeres en "M" først i linja, og du ikke vil endre noe (bare se) 
 * git pull origin _branchnavn_
 * git add _filnavn_
 * git add .
