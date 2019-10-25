@@ -2,8 +2,7 @@
 
 Vi jobber kontinuerlig med å legge til ny funksjonalitet og forbedre
 den eksisterende. Ikke alt er på plass ennå, og mye er foreløpig
-under produksjon. Ta likevel gjerne kontakt om du har
-tilbakemeldinger.
+under produksjon. Ta gjerne kontakt om du har [tilbakemeldinger](https://github.com/Artsdatabanken/nin-kart-frontend/issues).
 
 ## Skjulte og begrensede datasett
 
@@ -14,14 +13,14 @@ for å lese om de forskjellige systemene.
 
 ### Arter
 
-Grunnet enorme datamengder har vi i første omgang kun vist arter som
+Grunnet enorme datamengder har vi i første omgang kun vist [arter](https://nin.artsdatabanken.no/Biota/) som
 er byggesteiner for klassifisering av landskapstyper og natursystem.
 Etterhvert vil også flere arter bli tilgjengelige, med fokus på
 rødlistede og fremmede arter.
 
 ### Naturvernområder
 
-På grunn av tunge mengder data er naturvernområdene midlertidig
+På grunn av tunge mengder data er [naturvernområdene](https://nin.artsdatabanken.no/Naturvernområde/) midlertidig
 avskrudd i kartet mens vi finner ut hvordan å best presentere
 datasettene.
 
