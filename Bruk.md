@@ -53,7 +53,7 @@ forskjellige bokser med undersider du kan navigere deg videre til.
 
 ## Koder
 
-NiN-systemet har en kodestruktur. Ønsker du at aktuell NiN-kode skal vises sammen med nacn i navigering kan du gå inn på "instillinger". Disse finner du ved å klikke på "hamburgermeny" (tre horisontale striper øverst til venstre i vinduer" og huke av for "VIs koder i tillegg til navn". Du kan også velge å sortere navigeringsmneyen etter koder og ikke navn om du ønsker det.
+NiN-systemet har en kodestruktur. Ønsker du at aktuell NiN-kode skal vises sammen med nacn i navigering kan du gå inn på "innstillinger". Disse finner du ved å klikke på "hamburgermeny" (tre horisontale striper øverst til venstre i vinduer" og huke av for "Vis koder i tillegg til navn". Du kan også velge å sortere navigeringsmenyen etter koder og ikke navn om du ønsker det.
 
 ## Fravær av data
 
