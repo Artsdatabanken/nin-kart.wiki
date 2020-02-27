@@ -51,6 +51,10 @@ havnet i sidesystemet. Alt inne i boksen hierarki er høyere nivå enn
 ditt nåværende utvalg. Under dette hierarkiet vil det være
 forskjellige bokser med undersider du kan navigere deg videre til.
 
+## Koder
+
+NiN-systemet har en kodestruktur. Ønsker du at aktuell NiN-kode skal vises sammen med nacn i navigering kan du gå inn på "instillinger". Disse finner du ved å klikke på "hamburgermeny" (tre horisontale striper øverst til venstre i vinduer" og huke av for "VIs koder i tillegg til NAVN"
+
 ## Fravær av data
 
 Vi jobber fortløpende med tilgjengeliggjøre data fra våre
