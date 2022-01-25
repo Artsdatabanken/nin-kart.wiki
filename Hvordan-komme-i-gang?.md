@@ -55,6 +55,7 @@ Editoren som automatisk dukker opp da heter vim. Når du har redigert det den be
 * git commit -m "forklaring"
 * git pull origin _branchnavn_     _Ja, jeg repeterer fordi alltid pull før push_
 * git push origin _branchnavn_
+* npm install installerer det du trenger i prosjektet
 * npm run start åpner valgte branch i browser
 * 'ctrl c' to terminate brach job. (svar Y)
 
