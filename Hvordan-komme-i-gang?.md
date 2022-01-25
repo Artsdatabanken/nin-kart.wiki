@@ -5,6 +5,7 @@
 ## Ting du må installere
 - Git. For å kunne hente ned ting må man ha git installert. F.eks herifra: https://git-scm.com/download/win
 - Node.js F.eks herifra: https://nodejs.org/en/download/ 
+- Hvis ting feiler senere kan du ha for gammel versjon av node. Det kreves node v.12 eller nyere for å kjøre sass.
 
 ## Ting du mest sannsynlig allerede har
 - En eller annen form for powershell søk etter powershell så bør noen alternativer dukke opp
