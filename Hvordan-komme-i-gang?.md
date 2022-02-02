@@ -45,6 +45,10 @@ Editoren som automatisk dukker opp da heter vim. Når du har redigert det den be
 ## Litt viktig:
 - vi vil aldri at dere skal putte noe direkte inn i den greina som heter master. Vi har som regel en oppdatert gren som ikke er master-greina, og det kan være lurt å ta en rask titt på "insights" tabben under fanen "network" for å se hvor vi for tiden jobber. Naviger til den siste stabile varianten (navn kan variere, her kommer vi til å endre litt policy etterhvert), og pass på at denne er din aktive branch før du lager dine egne ting.
 
+## Kjør prosjektet
+* npm install installerer det du trenger i prosjektet
+* npm run start åpner valgte branch i browser
+* 'ctrl c' to terminate brach job. (svar Y)
 
 ## Git commandoer du kan ha bruk for:
 * git fetch 
@@ -56,9 +60,6 @@ Editoren som automatisk dukker opp da heter vim. Når du har redigert det den be
 * git commit -m "forklaring"
 * git pull origin _branchnavn_     _Ja, jeg repeterer fordi alltid pull før push_
 * git push origin _branchnavn_
-* npm install installerer det du trenger i prosjektet
-* npm run start åpner valgte branch i browser
-* 'ctrl c' to terminate brach job. (svar Y)
 
 Hvis du får en konflikt og du ikke vet hvordan å fikse det, hent en av oss :)
 
